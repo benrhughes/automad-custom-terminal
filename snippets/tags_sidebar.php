@@ -21,7 +21,7 @@
 	<@ end @></a>
 <@ end @>
 
-<h2>Search</h2>
+<br>
 <form action="" class="form-group">
 					<input 
 					type="search" 
