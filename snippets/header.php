@@ -21,6 +21,7 @@
 	<link rel="stylesheet" href="/packages/@{ theme }/dist/normalize/normalize.css">
 	<link rel="stylesheet" href="/packages/@{ theme }/dist/terminal/terminal.min.css">
 	<link rel="stylesheet" href="/packages/@{ theme }/dist/terminal/terminal.grid.css">
+	<link rel="stylesheet" href="/packages/@{ theme }/dist/custom.css">
 	<@ if @{ checkboxDarkTheme } @>
 		<link rel="stylesheet" href="/packages/@{ theme }/dist/terminal/terminal.dark.css">
 	<@ end @>

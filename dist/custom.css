@@ -1,0 +1,59 @@
+:root {
+	--page-width: 60em;
+	--global-font-size: 18px;
+}
+
+.terminal-prompt::after {
+  display: none;
+}
+
+main > section > header {
+  margin-top: 1rem;
+}
+
+.terminal h1 {
+  font-size: 1.6rem;
+}
+
+.terminal h2 {
+	font-size: 1.5rem;
+}
+
+br {
+  display: none;
+}
+
+footer {
+	display: flex;
+	flex-direction: row-reverse;
+	align-items: baseline;
+}
+
+footer > p {
+  flex-grow: 1;
+}
+
+footer > nav > ul {
+  display: flex;
+  flex-direction: row;
+}
+
+footer > nav > ul > li {
+  margin-left: 2em;
+}
+
+footer > nav > ul > li > a {
+  color: var(--secondary-color);
+  ::selection {
+  	background: var(--primary-color);
+  	color: var(--invert-font-color);
+  }
+}
+
+img {
+  width: auto;
+}
+
+aside {
+    margin-top: 2rem;
+}

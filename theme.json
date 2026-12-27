@@ -1,7 +1,7 @@
 {
-    "name": "Terminal",
-    "description": "A minimal blog theme for terminal lovers",
-	"author": "Marc Anton Dahmen",
+    "name": "Custom Terminal",
+    "description": "A fork of Automad's Termianl theme",
+	"author": "Ben Hughes",
     "license": "MIT",
     "masks": {
         "page": [
