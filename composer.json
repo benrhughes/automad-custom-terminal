@@ -1,6 +1,6 @@
 {
-    "name": "dahmen/automad-terminal",
-    "description": "A minimal Automad blog theme for terminal lovers",
+    "name": "benrhughes/automad-custom-terminal",
+    "description": "A customised version of Automad's Terminal theme",
     "type": "automad-package",
     "keywords": ["theme", "blog"],
     "license": "MIT",
@@ -8,7 +8,11 @@
 		{
 			"name": "Marc Anton Dahmen",
 			"homepage": "https://marcdahmen.de"
-		}
+		},
+        {
+            "name": "Ben Hughes",
+            "homepage": "https://benrhughes.com"
+        }
 	],
     "require": {
         "automad/package-installer": "^1.1 || dev-master",
