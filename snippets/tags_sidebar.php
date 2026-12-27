@@ -1,5 +1,5 @@
 <?php defined('AUTOMAD') or die('Direct access not permitted!'); ?>
-<h2>Tags</h2>
+<h3>Tags</h3>
 <@ newPagelist {
 	filter: @{ ?filter }, 
 	template: @{ templateFilter | def ('post') }
@@ -21,8 +21,7 @@
 	<@ end @></a>
 <@ end @>
 
-<br>
-<form action="@{ urlTagLinkTarget | def (@{ :parent }) }" class="form-group">
+<form class="search-form" action="@{ urlTagLinkTarget | def (@{ :parent }) }" class="form-group">
 					<input 
 					type="search" 
 					name="search" 
