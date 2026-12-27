@@ -13,7 +13,7 @@
 |
 <@ foreach in filters @>
 	<a 
-	href="?<@ queryStringMerge { filter: @{ :filter } } @>"
+	href="@{ urlTagLinkTarget | def (@{ :parent }) }?filter=@{ :filter }"
 	><@ if @{ ?filter } = @{ :filter} @>
 		<strong>#@{ :filter }</strong>
 	<@ else @>
