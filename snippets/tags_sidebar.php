@@ -22,7 +22,7 @@
 <@ end @>
 
 <br>
-<form action="" class="form-group">
+<form action="@{ urlTagLinkTarget | def (@{ :parent }) }" class="form-group">
 					<input 
 					type="search" 
 					name="search" 
