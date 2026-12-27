@@ -1,6 +1,7 @@
 <?php defined('AUTOMAD') or die('Direct access not permitted!'); ?>
 <main>
 	<@ newPagelist { 
+		type: 'children',
 		excludeCurrent: true,
 		template: @{ templateFilter }, 
 		filter: @{ ?filter }, 
