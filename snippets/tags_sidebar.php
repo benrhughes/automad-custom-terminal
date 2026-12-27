@@ -20,7 +20,16 @@
 		#@{ :filter }
 	<@ end @></a>
 <@ end @>
-<br>
+
+<h2>Search</h2>
+<form action="" class="form-group">
+					<input 
+					type="search" 
+					name="search" 
+					placeholder="@{ placeholderSearch | def ('Search') }"
+					value="@{ ?search }"
+					>
+				</form>
 <!--
 <ul>
 <@ foreach in filters @>
