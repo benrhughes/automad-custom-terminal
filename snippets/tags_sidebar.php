@@ -1,8 +1,27 @@
 <?php defined('AUTOMAD') or die('Direct access not permitted!'); ?>
 <h2>Tags</h2>
 <@ newPagelist {
+	filter: @{ ?filter }, 
 	template: @{ templateFilter | def ('post') }
 } @>
+
+<@ if not @{ ?filter } @>
+	<a href="@{ url }"><strong>@{ labelShowAll | def ('Show all') }</strong></a>
+<@ else @>
+	<a href="@{ url }">@{ labelShowAll | def ('Show all') }</a>
+<@ end @>
+|
+<@ foreach in filters @>
+	<a 
+	href="?<@ queryStringMerge { filter: @{ :filter } } @>"
+	><@ if @{ ?filter } = @{ :filter} @>
+		<strong>#@{ :filter }</strong>
+	<@ else @>
+		#@{ :filter }
+	<@ end @></a>
+<@ end @>
+<br>
+<!--
 <ul>
 <@ foreach in filters @>
 	<li>
@@ -10,3 +29,4 @@
 	</li>
 <@ end @>
 </ul>
+-->
