@@ -3,7 +3,7 @@
 <div class="components components-grid">
 	<@ snippets/blog_body.php @>
 	<aside>
-		<@ snippets/tags.php @>
+		<@ snippets/tags_sidebar.php @>
 	</aside>	
 </div>
 <@ snippets/footer.php @>
