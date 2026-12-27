@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head lang="en">
-	<?php if (substr(AM_VERSION, 0, 1) == '1') { ?>
+	<?php ?>
 		<@ set {
 			metaTitle: "@{ sitename } / @{ title | def ('404') }"
 		} @>
@@ -14,7 +14,8 @@
 			ogImage: @{ ogImage },
 			twitterCard: 'summary_large_image'
 		} @>
-	<?php } ?>
+	<?php ?>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<@ with @{ favicon } @><link href="@{ :file }" rel="shortcut icon" type="image/x-icon" /><@ end @>
 	<@ with @{ appleTouchIcon } @><link href="@{ :file }" rel="apple-touch-icon" /><@ end @>
 	<link rel="stylesheet" href="/packages/@{ theme }/dist/normalize/normalize.css">
