@@ -52,6 +52,7 @@ footer > nav > ul > li > a {
 
 img {
   width: auto;
+  max-width: 100%;
 }
 
 aside {
